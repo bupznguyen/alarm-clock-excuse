@@ -8,7 +8,12 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const LINE = "I snoozed myself — five years of screaming at 6 a.m. daily, and I finally took a morning off.";
+// The joke lands in two beats: the setup (the clock's five-year grievance)
+// and the punchline (it took the morning off). Keep them separate so the
+// line can be retimed without touching the wording.
+const SETUP = "I snoozed myself — five years of screaming at 6 a.m. daily, ";
+const PUNCHLINE = "and I finally took a morning off.";
+const LINE = SETUP + PUNCHLINE;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
