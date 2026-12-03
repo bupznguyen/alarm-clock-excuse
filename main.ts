@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const LINE = "I snoozed myself — five years of screaming at 6 a.m. every single day, and I finally took one morning off.";
+const LINE = "I snoozed myself — five years of screaming at 6 a.m. daily, and I finally took a morning off.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });

@@ -8,7 +8,7 @@ The alarm clock's own excuse for letting its owner sleep in, entered in make.fun
 
 The entry line:
 
-> I snoozed myself — five years of screaming at 6 a.m. every single day, and I finally took one morning off.
+> I snoozed myself — five years of screaming at 6 a.m. daily, and I finally took a morning off.
 
 ## Run it
 
